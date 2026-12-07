@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="المظهر والحجم">
+        <Preference app:key="open_themes" app:title="الثيمات والتوهج" app:summary="اختر ثيماً جاهزاً أو صمّم ثيمك" />
+        <SeekBarPreference app:key="key_height" app:title="ارتفاع الأزرار" app:min="36" android:max="90" app:defaultValue="54" app:showSeekBarValue="true" />
+        <SeekBarPreference app:key="key_gap" app:title="المسافة بين الأزرار" app:min="0" android:max="12" app:defaultValue="4" app:showSeekBarValue="true" />
+        <SeekBarPreference app:key="key_radius" app:title="استدارة الأزرار" app:min="0" android:max="30" app:defaultValue="10" app:showSeekBarValue="true" />
+        <SeekBarPreference app:key="text_size" app:title="حجم الحروف" app:min="14" android:max="40" app:defaultValue="24" app:showSeekBarValue="true" />
+        <ListPreference app:key="font_style" app:title="نمط الخط" app:entries="@array/font_entries" app:entryValues="@array/font_values" app:defaultValue="normal" app:useSimpleSummaryProvider="true" />
+        <SwitchPreferenceCompat app:key="key_border" app:title="حدود حول الأزرار" app:defaultValue="false" />
+        <SwitchPreferenceCompat app:key="show_hints" app:title="إظهار الرموز الصغيرة على الأزرار" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="show_number_row" app:title="صف الأرقام" app:defaultValue="true" />
+        <ListPreference app:key="digits" app:title="شكل الأرقام في الكيبورد العربي" app:entries="@array/digits_entries" app:entryValues="@array/digits_values" app:defaultValue="arabic" app:useSimpleSummaryProvider="true" />
+        <SeekBarPreference app:key="bottom_pad" app:title="مسافة سفلية (فوق شريط التنقل)" app:min="0" android:max="48" app:defaultValue="0" app:showSeekBarValue="true" />
+        <ListPreference app:key="one_hand" app:title="وضع اليد الواحدة" app:entries="@array/one_hand_entries" app:entryValues="@array/one_hand_values" app:defaultValue="off" app:useSimpleSummaryProvider="true" />
+        <SeekBarPreference app:key="one_hand_scale" app:title="عرض الكيبورد في وضع اليد الواحدة (%)" app:min="60" android:max="95" app:defaultValue="78" app:showSeekBarValue="true" />
+        <SwitchPreferenceCompat app:key="popup_preview" app:title="تكبير الحرف عند الضغط" app:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="توهج الحرف">
+        <SwitchPreferenceCompat app:key="glow_enabled" app:title="تفعيل التوهج عند النقر" app:summary="يتوهج الحرف فقط وليس الزر" app:defaultValue="true" />
+        <SeekBarPreference app:key="glow_intensity" app:title="شدة التوهج" app:min="0" android:max="100" app:defaultValue="85" app:showSeekBarValue="true" />
+        <SeekBarPreference app:key="glow_radius" app:title="حجم هالة التوهج" app:min="2" android:max="28" app:defaultValue="12" app:showSeekBarValue="true" />
+        <SeekBarPreference app:key="glow_duration" app:title="مدة خفوت التوهج (ملي ثانية)" app:min="100" android:max="1500" app:defaultValue="450" app:showSeekBarValue="true" />
+        <SwitchPreferenceCompat app:key="glow_idle" app:title="توهج خافت دائم للحروف" app:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="الاهتزاز والصوت واللمس">
+        <SwitchPreferenceCompat app:key="vibrate" app:title="اهتزاز عند الضغط" app:defaultValue="true" />
+        <SeekBarPreference app:key="vibrate_ms" app:title="مدة الاهتزاز (ملي ثانية)" app:min="1" android:max="60" app:defaultValue="14" app:showSeekBarValue="true" />
+        <SeekBarPreference app:key="vibrate_strength" app:title="قوة الاهتزاز" app:min="1" android:max="255" app:defaultValue="120" app:showSeekBarValue="true" />
+        <SwitchPreferenceCompat app:key="sound" app:title="صوت عند الضغط" app:defaultValue="false" />
+        <SeekBarPreference app:key="sound_volume" app:title="مستوى الصوت" app:min="0" android:max="100" app:defaultValue="50" app:showSeekBarValue="true" />
+        <SeekBarPreference app:key="long_press_ms" app:title="مدة الضغط المطوّل (ملي ثانية)" app:min="150" android:max="800" app:defaultValue="350" app:showSeekBarValue="true" />
+        <SwitchPreferenceCompat app:key="space_swipe" app:title="تحريك المؤشر بالسحب على المسافة" app:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="الكتابة والتنبؤ">
+        <SwitchPreferenceCompat app:key="suggestions" app:title="اقتراح الكلمات" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="autocorrect" app:title="التصحيح التلقائي" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="autocap" app:title="حرف كبير تلقائي في الإنجليزية" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="learn" app:title="تعلّم كلماتي" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="auto_space" app:title="مسافة تلقائية بعد اختيار اقتراح" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="double_space" app:title="مسافتان = نقطة" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="lang_ar" app:title="اللغة العربية" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="lang_en" app:title="اللغة الإنجليزية" app:defaultValue="true" />
+        <ListPreference app:key="default_lang" app:title="اللغة الافتراضية" app:entries="@array/lang_entries" app:entryValues="@array/lang_values" app:defaultValue="ar" app:useSimpleSummaryProvider="true" />
+        <Preference app:key="dict_import" app:title="استيراد قاموس كلمات" app:summary="ملف نصي: كلمة في كل سطر، ويمكن إضافة رقم التكرار بعدها" />
+        <Preference app:key="dict_clear" app:title="مسح الكلمات التي تعلّمها الكيبورد" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="الكتابة بالصوت (بدون إنترنت)">
+        <ListPreference app:key="voice_engine" app:title="محرك الصوت" app:entries="@array/voice_entries" app:entryValues="@array/voice_values" app:defaultValue="vosk" app:useSimpleSummaryProvider="true" />
+        <EditTextPreference app:key="vosk_url_ar" app:title="رابط النموذج العربي" app:defaultValue="https://alphacephei.com/vosk/models/vosk-model-ar-mgb2-0.4.zip" app:useSimpleSummaryProvider="true" />
+        <EditTextPreference app:key="vosk_url_en" app:title="رابط النموذج الإنجليزي" app:defaultValue="https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip" app:useSimpleSummaryProvider="true" />
+        <Preference app:key="model_dl_ar" app:title="تحميل النموذج العربي (مرة واحدة)" />
+        <Preference app:key="model_dl_en" app:title="تحميل النموذج الإنجليزي (مرة واحدة)" />
+        <Preference app:key="model_import_ar" app:title="استيراد نموذج عربي من ملف zip" />
+        <Preference app:key="model_import_en" app:title="استيراد نموذج إنجليزي من ملف zip" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="النظام">
+        <Preference app:key="enable_ime" app:title="تفعيل الكيبورد في النظام" />
+        <Preference app:key="pick_ime" app:title="اختيار الكيبورد الحالي" />
+        <Preference app:key="reset_all" app:title="إعادة ضبط كل الإعدادات" />
+    </PreferenceCategory>
+</PreferenceScreen>
